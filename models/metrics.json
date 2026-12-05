@@ -1,0 +1,23 @@
+{
+  "Quantile_TFT": {
+    "MAE": 7.655,
+    "RMSE": 12.272,
+    "MAPE": 8.91,
+    "WQL": 0.0606
+  },
+  "LSTM_MultiHorizon": {
+    "MAE": 17.8,
+    "RMSE": 32.019,
+    "MAPE": 18.51,
+    "WQL": 0.2105
+  },
+  "LSTM_NextDay": {
+    "MAE": 15.318,
+    "RMSE": 29.428,
+    "MAPE": 15.66,
+    "WQL": 0.1795
+  },
+  "training_rows": 9630,
+  "test_rows": 900,
+  "cutoff_date": "2026-10-01"
+}
